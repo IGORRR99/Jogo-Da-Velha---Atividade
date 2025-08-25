@@ -1,0 +1,15 @@
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\bin\Debug\net9.0\Jogo da Véia.exe
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\bin\Debug\net9.0\Jogo da Véia.deps.json
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\bin\Debug\net9.0\Jogo da Véia.runtimeconfig.json
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\bin\Debug\net9.0\Jogo da Véia.dll
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\bin\Debug\net9.0\Jogo da Véia.pdb
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.AssemblyInfoInputs.cache
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.AssemblyInfo.cs
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.csproj.CoreCompileInputs.cache
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.sourcelink.json
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.dll
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\refint\Jogo da Véia.dll
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.pdb
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\Jogo da Véia.genruntimeconfig.cache
+C:\Users\gurhn\Documents\EstruturaDeDados25\Exercicios\Jogo da Velha\obj\Debug\net9.0\ref\Jogo da Véia.dll
